@@ -1,0 +1,13 @@
+# GitHub Sponsors & Donation Configuration
+# Documentation: https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/customizing-your-repository/displaying-a-sponsor-button-in-your-repository
+# Replace each placeholder below with your active funding handle or URL.
+
+github: [your-github-handle]
+open_collective: your-collective-slug
+ko_fi: your-kofi-handle
+# patreon: your-patreon-handle
+# liberapay: your-liberapay-handle
+custom:
+  - https://paypal.me/your-paypal-handle
+  - https://wise.com/pay/me/your-wise-handle
+  - https://example.org/aircargo-grants

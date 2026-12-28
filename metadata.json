@@ -1,0 +1,6 @@
+{
+  "name": "AirCargo Hub & Spoke Network Manager",
+  "description": "Enterprise aviation operations control center to classify global airports into cargo routing tiers, map hub-and-spoke lanes, and simulate multi-leg cargo transit paths with MCT and aircraft bottleneck checks.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
